@@ -28,6 +28,7 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-web'
 	developmentOnly 'org.springframework.boot:spring-boot-devtools'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	implementation 'org.springframework.boot:spring-boot-starter-batch'
 
 	/* Lombok */
 	compileOnly 'org.projectlombok:lombok'
@@ -46,6 +47,9 @@ dependencies {
 
 	/* Junit(Test) */
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+	/* spring batch */
+	testImplementation 'org.springframework.batch:spring-batch-test'
 
 	/* Validation */
 	implementation 'org.springframework.boot:spring-boot-starter-validation'

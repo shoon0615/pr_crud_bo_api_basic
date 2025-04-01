@@ -67,6 +67,12 @@ spring:
     username: sa
     password:
 
+---
+spring:
+  batch:
+    jdbc:
+      initialize-schema: never
+
   # 환경변수 설정
 #  datasource:
 #    driver-class-name: org.h2.Driver
